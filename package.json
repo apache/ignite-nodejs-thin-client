@@ -39,7 +39,7 @@
     "jasmine-reporters": "2.5.0",
     "ps-tree": "1.2.0",
     "process-exists": "4.0.0",
-    "glob": "7.1.6",
+    "glob": "14.0.6",
     "@types/node": "14.14.2",
     "@types/long": "4.0.1",
     "typescript": "4.0.3",
